@@ -26,3 +26,7 @@ require __DIR__.'/auth.php';
 require __DIR__.'/tiket.php';
 require __DIR__.'/webevent.php';
 require __DIR__.'/pembicara.php';
+
+Route::get('/api/tiket', function () {
+    return \App\Models\Tiket::all();
+});
