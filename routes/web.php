@@ -30,3 +30,7 @@ require __DIR__.'/pembicara.php';
 Route::get('/api/tiket', function () {
     return \App\Models\Tiket::all();
 });
+
+Route::get('/api/events', function () {
+    return \App\Models\Event::all();
+});

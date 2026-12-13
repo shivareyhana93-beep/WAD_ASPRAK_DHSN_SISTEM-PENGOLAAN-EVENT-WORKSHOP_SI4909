@@ -1,6 +1,10 @@
 {
   "resources/css/app.css": {
+<<<<<<< HEAD
     "file": "assets/app-zivRtB-n.css",
+=======
+    "file": "assets/app-DXctdb4o.css",
+>>>>>>> d2800057add7e1352c24bb4e4eb6c8f9a1e76ed5
     "src": "resources/css/app.css",
     "isEntry": true
   },
