@@ -26,3 +26,8 @@ require __DIR__.'/auth.php';
 require __DIR__.'/tiket.php';
 require __DIR__.'/webevent.php';
 require __DIR__.'/pembicara.php';
+
+// EndPoint API untuk praktikum deployment
+Route::get('/api/events', function () {
+    return \App\Models\Event::all();
+});
