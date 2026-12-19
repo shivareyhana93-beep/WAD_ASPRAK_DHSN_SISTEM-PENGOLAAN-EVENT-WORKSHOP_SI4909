@@ -34,3 +34,7 @@ Route::get('/api/tiket', function () {
 Route::get('/api/events', function () {
     return \App\Models\Event::all();
 });
+// Endpoint API untuk praktikum deployment
+Route::get('/api/peserta', function () {
+    return \App\Models\Peserta::all();
+});
